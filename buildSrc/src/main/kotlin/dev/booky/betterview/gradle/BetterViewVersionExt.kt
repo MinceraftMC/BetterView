@@ -22,6 +22,7 @@ abstract class BetterViewVersionExt(
 
     @ApiStatus.Internal
     fun dependencyVersion(): Provider<String> {
-        return versionName.map { "v${it.replace(".", "")}" }
+        // support release candidates/pre-releases
+        return versionName.map { "v${it.substringBefore('-').replace(".", "")}" }
     }
 }

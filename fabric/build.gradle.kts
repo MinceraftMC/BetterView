@@ -7,9 +7,9 @@ plugins {
     id("betterview.publishing")
 }
 
-val testTaskVersion = "26.3"
+val testTaskVersion = "26.4"
 val testTaskJavaVersion = JavaLanguageVersion.of(25)
-val testTaskVersionFiltered = testTaskVersion.replace(".", "")
+val testTaskVersionFiltered = testTaskVersion.substringBefore('-').replace(".", "")
 
 val includeAll: Configuration by configurations.creating
 

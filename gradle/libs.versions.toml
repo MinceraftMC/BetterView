@@ -2,7 +2,7 @@
 # plugins
 paperweight = "2.0.0-beta.21"
 shadow = "9.4.1"
-loom = "1.16-SNAPSHOT"
+loom = "1.19-SNAPSHOT"
 pluginyml = "0.6.0"
 runtask = "3.0.2"
 modpublish = "1.1.0"
@@ -29,10 +29,11 @@ paper-v12111 = "1.21.11-R0.1-SNAPSHOT"
 paper-v2612 = "26.1.2.build.+"
 paper-v262 = "26.2.build.+"
 paper-v263 = "26.3.build.+"
+paper-v264 = "26.4.build.+"
 bstats = "3.1.0"
 
 # fabric
-fabric-loader = "0.19.2"
+fabric-loader = "0.20.1"
 option = "1.1.0" # minimum version required for configurate
 moonrise-v1211 = "gS0UE969" # https://modrinth.com/mod/moonrise-opt/version/gS0UE969
 adventure-platform-fabric-v1211 = "5.14.1"
@@ -55,6 +56,8 @@ moonrise-v262 = "W0HImEBl" # https://modrinth.com/mod/moonrise-opt/version/W0HIm
 adventure-platform-fabric-v262 = "7.0.0"
 moonrise-v263 = "5WWnR77M" # https://modrinth.com/mod/moonrise-opt/version/5WWnR77M
 adventure-platform-fabric-v263 = "7.2.0"
+moonrise-v264 = "GF5B3mlf" # https://modrinth.com/mod/moonrise-opt/version/GF5B3mlf
+adventure-platform-fabric-v264 = "7.3.0-SNAPSHOT"
 
 [libraries]
 # plugins

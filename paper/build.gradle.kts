@@ -22,6 +22,8 @@ dependencies {
 
     // download caffeine caching library on runtime
     library(libs.caffeine)
+    // ensure this library is loaded at runtime
+    library(libs.configurate.yaml)
 }
 
 tasks.withType<Jar> {
@@ -73,7 +75,7 @@ configure<RunPaperExtension> {
     folia.registerTask()
 }
 
-val testVersion = "26.3"
+val testVersion = "26.4"
 val testJavaVersion = 25
 
 tasks.withType<RunServer> {
