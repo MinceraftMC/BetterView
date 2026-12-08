@@ -4,7 +4,7 @@ plugins {
 
 allprojects {
     group = "dev.booky.betterview"
-    version = "2.2.2"
+    version = "2.2.3-SNAPSHOT"
 }
 
 subprojects {
