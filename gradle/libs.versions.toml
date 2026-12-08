@@ -4,7 +4,7 @@ paperweight = "2.0.0-beta.21"
 shadow = "9.4.1"
 loom = "1.19-SNAPSHOT"
 pluginyml = "0.6.0"
-runtask = "3.0.2"
+runtask = "3.1.0"
 modpublish = "1.1.0"
 
 # common
@@ -56,7 +56,7 @@ moonrise-v262 = "W0HImEBl" # https://modrinth.com/mod/moonrise-opt/version/W0HIm
 adventure-platform-fabric-v262 = "7.0.0"
 moonrise-v263 = "5WWnR77M" # https://modrinth.com/mod/moonrise-opt/version/5WWnR77M
 adventure-platform-fabric-v263 = "7.2.0"
-moonrise-v264 = "GF5B3mlf" # https://modrinth.com/mod/moonrise-opt/version/GF5B3mlf
+moonrise-v264 = "YbpXwgz1" # https://modrinth.com/mod/moonrise-opt/version/YbpXwgz1
 adventure-platform-fabric-v264 = "7.3.0-SNAPSHOT"
 
 [libraries]
