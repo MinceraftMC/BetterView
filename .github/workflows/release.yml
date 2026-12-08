@@ -16,7 +16,7 @@ jobs:
     strategy:
       matrix:
         java:
-          - 21
+          - 25
 
     steps:
       - name: Checkout code
