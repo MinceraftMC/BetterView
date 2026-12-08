@@ -1,3 +1,12 @@
+# v2.2.2
+
+## What's Changed
+
+- Add support for Fabric 26.4.x ([`f8fab37`](https://github.com/MinceraftMC/BetterView/commit/f8fab3780a9aede983b3e9b1b6df102c90477bc5), [`22832fe`](https://github.com/MinceraftMC/BetterView/commit/22832fecb6a0c4537cf2306f69d4885e70e265a9))
+- Add support for Paper 26.4.x ([`f8fab37`](https://github.com/MinceraftMC/BetterView/commit/f8fab3780a9aede983b3e9b1b6df102c90477bc5))
+
+**Full Changelog**: [`v2.2.1...v2.2.2`](https://github.com/MinceraftMC/BetterView/compare/v2.2.1...v2.2.2)
+
 # v2.2.1
 
 ## What's Changed
